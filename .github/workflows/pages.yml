@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: drews5/drews
-          # Publish the editor's content tools and matching public page renderer together.
+          # Publish the editor and matching renderer together, including photo framing and suggestion recovery fixes.
           ref: main
       - uses: actions/setup-node@v4
         with:
